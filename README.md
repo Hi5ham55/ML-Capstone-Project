@@ -117,11 +117,21 @@ The preprocessing stage includes:
 
 ### Option 1: Google Colab (Recommended)
 
-1. Open the [latest GitHub notebook in Google Colab](https://colab.research.google.com/github/Hi5ham55/ML-Capstone-Project/blob/main/notebooks/California_Housing_Prices_ML_Capstone_Project.ipynb). The original [Drive notebook](https://colab.research.google.com/drive/1vrvQQxNCWEcFbfbJOSlW6ND3i7nGJTHd?usp=sharing) is a separate copy.
-2. Make sure you have access to the notebook.
-3. Run the data-loading cell. It uses a local copy when available; otherwise it loads the original CSV directly from this public repository.
-4. Run the notebook cells in order, starting from the first cell.
-5. Review the generated outputs, evaluation metrics, and visualizations.
+1. Open the [notebook in Google Colab](https://colab.research.google.com/github/Hi5ham55/ML-Capstone-Project/blob/main/notebooks/California_Housing_Prices_ML_Capstone_Project.ipynb), or use the original [Drive notebook](https://colab.research.google.com/drive/1vrvQQxNCWEcFbfbJOSlW6ND3i7nGJTHd?usp=sharing).
+2. Connect to a Colab runtime.
+3. Download the original [housing.csv](data/housing.csv) from the repository. In Colab's Files panel, create a folder named `data` inside `/content` and upload `housing.csv` into that folder.
+
+   Alternatively, run the following commands in a temporary Colab code cell before running the project:
+
+   ```python
+   !mkdir -p /content/data
+   !wget -q -O /content/data/housing.csv https://raw.githubusercontent.com/Hi5ham55/ML-Capstone-Project/main/data/housing.csv
+   ```
+
+4. Confirm that the file is available at `/content/data/housing.csv`. This is the exact path used by the original notebook.
+5. Run all original notebook cells in order and review the outputs, evaluation metrics, and visualizations.
+
+> Colab runtime files are temporary. Repeat the dataset setup after a runtime reset if the file is missing. The original notebook does not download the dataset automatically.
 
 ### Option 2: Run Locally
 
@@ -129,19 +139,16 @@ The preprocessing stage includes:
 
 ```bash
 git clone https://github.com/Hi5ham55/ML-Capstone-Project.git
-```
-
-2. Navigate to the project directory:
-
-```bash
 cd ML-Capstone-Project
 ```
 
-3. Create and activate a Python virtual environment:
+2. Create a Python virtual environment:
 
 ```bash
 python -m venv .venv
 ```
+
+3. Activate the environment.
 
 Windows (Command Prompt):
 
@@ -155,27 +162,22 @@ macOS/Linux:
 source .venv/bin/activate
 ```
 
-Install the required libraries:
+4. Install the required libraries:
 
 ```bash
 python -m pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 ```
 
-4. Launch Jupyter Notebook:
+5. Launch Jupyter Notebook:
 
 ```bash
 jupyter notebook
 ```
 
-5. Open:
+6. Open `notebooks/California_Housing_Prices_ML_Capstone_Project.ipynb`. For local execution, make a separate local copy of the notebook and replace the four occurrences of `/content/data/housing.csv` (in cells 3, 10, 17, and 24, counting the opening Markdown cell) with the absolute path to your local `data/housing.csv` file. Keep the original notebook in the repository unchanged.
+7. Run all cells in order. The supervised models use the original CSV to fit preprocessing on training data only.
 
-```text
-notebooks/California_Housing_Prices_ML_Capstone_Project.ipynb
-```
-
-6. Run all cells in order. The notebook automatically detects `data/housing.csv` from the repository root or the `notebooks/` folder and falls back to the public raw CSV URL if necessary. The supervised models use the original CSV to fit preprocessing on training data only.
-
-> The Google Colab link points to a separate Drive copy. To use the latest GitHub version, [open it in Colab](https://colab.research.google.com/github/Hi5ham55/ML-Capstone-Project/blob/main/notebooks/California_Housing_Prices_ML_Capstone_Project.ipynb).
+The notebook was developed for Google Colab; local execution may require compatible library versions. Colab is the recommended option to run the original notebook without changing its code.
 
 ## Project Results
 
