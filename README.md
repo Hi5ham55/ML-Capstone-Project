@@ -35,7 +35,8 @@ The project demonstrates the complete Machine Learning workflow, including data 
 The project uses the California Housing dataset, which contains information about housing districts in California.
 
 - **Number of records:** 20,640
-- **Number of features:** 10
+- **Number of columns:** 10 (9 input features and 1 target)
+- **Source:** Kaggle – [California Housing Prices](https://www.kaggle.com/datasets/camnugent/california-housing-prices)
 - **Target variable:** Median House Value (`median_house_value`)
 
 The dataset includes features such as median income, housing age, total rooms, total bedrooms, population, households, geographical coordinates, and ocean proximity.
@@ -82,7 +83,7 @@ ML-Capstone-Project/
 ├── notebooks/
 │   └── California_Housing_Prices_ML_Capstone_Project.ipynb
 │
-├── results/
+├── results/  # Eight saved visualizations
 │
 ├── README.md
 │
@@ -118,7 +119,7 @@ The preprocessing stage includes:
 
 1. Open the [Google Colab Notebook](https://colab.research.google.com/drive/1vrvQQxNCWEcFbfbJOSlW6ND3i7nGJTHd?usp=sharing).
 2. Make sure you have access to the notebook.
-3. Upload or connect the required dataset files if prompted.
+3. Run the data-loading cell. It uses a local copy when available; otherwise it loads the original CSV directly from this public repository.
 4. Run the notebook cells in order, starting from the first cell.
 5. Review the generated outputs, evaluation metrics, and visualizations.
 
@@ -136,10 +137,28 @@ git clone https://github.com/Hi5ham55/ML-Capstone-Project.git
 cd ML-Capstone-Project
 ```
 
-3. Install the required libraries:
+3. Create and activate a Python virtual environment:
 
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+python -m venv .venv
+```
+
+Windows (Command Prompt):
+
+```bat
+.venv\Scripts\activate.bat
+```
+
+macOS/Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+Install the required libraries:
+
+```bash
+python -m pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 ```
 
 4. Launch Jupyter Notebook:
@@ -154,7 +173,9 @@ jupyter notebook
 notebooks/California_Housing_Prices_ML_Capstone_Project.ipynb
 ```
 
-6. Make sure the dataset files are available in the `data/` directory and that the notebook's data paths match your local folder structure.
+6. Run all cells in order. The notebook automatically detects `data/housing.csv` from the repository root or the `notebooks/` folder and falls back to the public raw CSV URL if necessary. The supervised models use the original CSV to fit preprocessing on training data only.
+
+> The Google Colab link points to a separate Drive copy. To use the latest GitHub version, [open it in Colab](https://colab.research.google.com/github/Hi5ham55/ML-Capstone-Project/blob/main/notebooks/California_Housing_Prices_ML_Capstone_Project.ipynb).
 
 ## Project Results
 
@@ -169,6 +190,19 @@ The implemented models produced the following results:
 These results provide an overview of the models' performance on the selected dataset and experimental setup.
 
 For detailed results, visualizations, methodology, and discussion, please refer to the final project report and the Google Colab notebook.
+
+## Saved Visualizations
+
+- [house value distribution](results/01_house_value_distribution.png)
+- [income vs house value](results/02_income_vs_house_value.png)
+- [ocean proximity distribution](results/03_ocean_proximity_distribution.png)
+- [correlation heatmap](results/04_correlation_heatmap.png)
+- [actual vs predicted](results/05_actual_vs_predicted.png)
+- [confusion matrix](results/06_confusion_matrix.png)
+- [elbow method](results/07_elbow_method.png)
+- [geographical clusters](results/08_geographical_clusters.png)
+
+The count plot counts housing district records, not individual houses. The saved image is from the original notebook run.
 
 ## Conclusion
 
