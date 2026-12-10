@@ -117,7 +117,7 @@ The preprocessing stage includes:
 
 ### Option 1: Google Colab (Recommended)
 
-1. Open the [Google Colab Notebook](https://colab.research.google.com/drive/1vrvQQxNCWEcFbfbJOSlW6ND3i7nGJTHd?usp=sharing).
+1. Open the [latest GitHub notebook in Google Colab](https://colab.research.google.com/github/Hi5ham55/ML-Capstone-Project/blob/main/notebooks/California_Housing_Prices_ML_Capstone_Project.ipynb). The original [Drive notebook](https://colab.research.google.com/drive/1vrvQQxNCWEcFbfbJOSlW6ND3i7nGJTHd?usp=sharing) is a separate copy.
 2. Make sure you have access to the notebook.
 3. Run the data-loading cell. It uses a local copy when available; otherwise it loads the original CSV directly from this public repository.
 4. Run the notebook cells in order, starting from the first cell.
@@ -202,7 +202,7 @@ For detailed results, visualizations, methodology, and discussion, please refer 
 - [elbow method](results/07_elbow_method.png)
 - [geographical clusters](results/08_geographical_clusters.png)
 
-The count plot counts housing district records, not individual houses. The saved image is from the original notebook run.
+The count plot counts housing district records, not individual houses. The saved images are from the original notebook run. All eight figures and interpretation notes are also included in Appendix A of the final report.
 
 ## Conclusion
 
