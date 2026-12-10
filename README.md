@@ -80,7 +80,7 @@ ML-Capstone-Project/
 │   └── housing_clean.csv
 │
 ├── notebooks/
-│   └── California_Housing_ML_Analysis.ipynb
+│   └── California_Housing_Prices_ML_Capstone_Project.ipynb
 │
 ├── results/
 │
@@ -151,7 +151,7 @@ jupyter notebook
 5. Open:
 
 ```text
-notebooks/California_Housing_ML_Analysis.ipynb
+notebooks/California_Housing_Prices_ML_Capstone_Project.ipynb
 ```
 
 6. Make sure the dataset files are available in the `data/` directory and that the notebook's data paths match your local folder structure.
