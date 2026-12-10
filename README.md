@@ -181,7 +181,7 @@ The project also highlights the importance of data preprocessing, model evaluati
 ## Project Documentation
 
 - **Final Project Report:** [project_report.pdf](project_report.pdf)
-- **Google Colab Notebook:** [California Housing ML Analysis](https://colab.research.google.com/drive/1vrvQQxNCWEcFbfbJOSlW6ND3i7nGJTHd?usp=sharing)
+- **Google Colab Notebook:** [California Housing Prices ML Capstone Project](https://colab.research.google.com/drive/1vrvQQxNCWEcFbfbJOSlW6ND3i7nGJTHd?usp=sharing)
 - **GitHub Repository:** [ML-Capstone-Project](https://github.com/Hi5ham55/ML-Capstone-Project)
 
 ---
